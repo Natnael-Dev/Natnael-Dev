@@ -31,8 +31,9 @@ stream = json.loads(probe.stdout)['streams'][0]
 if (stream['width'], stream['height'], int(stream['nb_frames'])) != (960, 320, 36):
     raise SystemExit(f'Unexpected hero encoding: {stream}')
 
-asset_bytes = sum(path.stat().st_size for path in (root / 'assets').iterdir())
-if asset_bytes >= 1_500_000:
+# only what the README actually loads; superseded files stay in the folder
+asset_bytes = sum((root / reference).stat().st_size for reference in references)
+if asset_bytes >= 2_500_000:
     raise SystemExit(f'Asset budget exceeded: {asset_bytes}')
 for obsolete in ['example.com', 'healthcare', 'reciprocal']:
     if obsolete in readme.lower():

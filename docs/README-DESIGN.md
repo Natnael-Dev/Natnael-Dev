@@ -94,3 +94,11 @@ and skills stay still. Workshop and footer use embedded local artwork in
 self-contained SVGs, with static reduced-motion image sources. The footer
 astronaut has a raised hand and gently rocks as it floats. All motion is
 decorative; nothing implies live system status.
+
+## Refined original (2026-12-22)
+
+The name now sits inside the hands banner. Projects are a two-column card grid
+built from real screenshots (Polyphony uses a diagram of its agent roles).
+Text in the new SVGs is outlined to paths, so no fonts are needed. Earlier
+assets are kept in the folder for rollback; `scripts/build-project-covers.py`
+and `scripts/build-hero.ps1` only rebuild those earlier assets.
