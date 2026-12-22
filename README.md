@@ -55,7 +55,7 @@ i make apps, tools, and whatever idea won’t leave my head: mostly web, mobile 
 </tr>
 </table>
 
-Also: [amharic-lorem](https://github.com/Natnael-Dev/amharic-lorem), amharic placeholder text from verified sentences and proverbs. CLI and API, zero dependencies.
+Also: [amharic-lorem](https://github.com/Natnael-Dev/amharic-lorem), Amharic placeholder text from verified sentences and proverbs. CLI and API, zero dependencies.
 
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/head-tools-dark.svg">
